@@ -6,7 +6,7 @@ import axios from 'axios';
 import './App.css';
 
 // --- CONFIGURATION ---
-const API_URL = 'http://localhost:3000/api/students';
+const API_URL = 'https://student-hub-api.vercel.app/api/students';
 
 // --- PAGE 1: HOME PAGE ---
 const HomePage = () => (
