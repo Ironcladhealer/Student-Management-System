@@ -1,0 +1,60 @@
+/* src/App.css */
+:root {
+  --bg-black: #080808;
+  --card-dark: #121212;
+  --pink-neon: #ff2e63;
+  --pink-glow: rgba(255, 46, 99, 0.3);
+  --text-gray: #b0b0b0;
+}
+
+body {
+  background-color: var(--bg-black);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+}
+
+.navbar-custom {
+  background-color: var(--card-dark);
+  border-bottom: 2px solid var(--pink-neon);
+  padding: 1rem;
+}
+
+.btn-pink {
+  background-color: var(--pink-neon);
+  border: none;
+  color: white;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn-pink:hover {
+  background-color: #ff5c8a;
+  box-shadow: 0 0 15px var(--pink-glow);
+  color: white;
+}
+
+.btn-outline-pink {
+  border: 2px solid var(--pink-neon);
+  color: var(--pink-neon);
+  background: transparent;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 8px;
+}
+
+.btn-outline-pink:hover {
+  background-color: var(--pink-neon);
+  color: white;
+}
+
+.glass-card {
+  background: var(--card-dark);
+  border: 1px solid #333;
+  border-radius: 15px;
+  color: white;
+}
+
+.pink-text { color: var(--pink-neon); }
